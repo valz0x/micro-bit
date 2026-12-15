@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="1-UG!/0fq{Lvna-(3r)v" x="0" y="0"><statement name="HANDLER"><block type="device_show_number" id=",`SxV+m#Z,L:/)jXfh]*"><value name="number"><shadow type="math_number" id="K2x}/t0v{v7c*PTz%Dn7"><field name="NUM">321</field></shadow></value></block></statement></block><block type="device_forever" id="jv_/kH{EJ8{71MvnREa*" x="208" y="-4"><statement name="HANDLER"><block type="device_show_leds" id="T}}77YJmfs76Rj!FP,1z"><field name="LEDS">`
+        . # # # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field></block></statement></block></xml>
